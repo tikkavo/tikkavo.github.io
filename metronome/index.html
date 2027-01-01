@@ -1,46 +1,126 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="disco">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tikkavo: support</title>
-<link rel="stylesheet" href="style.css">
+<title>Tikkavo: metronome, tempo trainer and tuner for iPhone</title>
+<meta name="description" content="A precise metronome for iPhone with a tempo trainer and a tuner on the same dial.">
+<link rel="canonical" href="https://tikkavo.com/metronome/">
+<link rel="alternate" hreflang="en" href="https://tikkavo.com/metronome/">
+<link rel="alternate" hreflang="pl" href="https://tikkavo.com/metronome/pl/">
+<meta property="og:title" content="Tikkavo: metronome, tempo trainer and tuner for iPhone">
+<meta property="og:description" content="A precise metronome for iPhone with a tempo trainer and a tuner on the same dial.">
+<meta property="og:url" content="https://tikkavo.com/metronome/">
+<meta property="og:image" content="https://tikkavo.com/metronome/assets/icon-disco.png">
+<link rel="icon" href="assets/icon-disco.png">
+<link rel="stylesheet" href="landing.css">
+<script>if (location.hash === "#pl") location.replace("pl/#support");</script>
+<script src="landing.js" defer></script>
 </head>
 <body>
-<nav><a href="#en">English</a><a href="#pl">Polski</a><a href="privacy.html">Privacy policy / Polityka prywatności</a></nav>
+<header class="wrap">
+<a class="brand" href="./"><img src="assets/icon-disco.png" width="40" height="40" alt="">Tikkavo</a>
+<nav><a href="#support">Support</a><a href="pl/" lang="pl" hreflang="pl">Polski</a></nav>
+</header>
 
 <main>
-<section id="en">
-<h1>Tikkavo support</h1>
-<p>Tikkavo is a metronome, tempo trainer and tuner for iPhone.</p>
-<h2>Contact</h2>
-<p>Write to <a href="mailto:support@tikkavo.com">support@tikkavo.com</a>. Please include your iPhone model and iOS version.</p>
-<h2>I bought Pro and it is still locked</h2>
-<p>Tap a locked feature, then Restore purchase. Use the same Apple Account you bought it with.</p>
-<h2>How does the free trial work?</h2>
-<p>You start it yourself from a locked feature or from Settings. It opens the trainer, the tuner, the extra voices and the Disco theme for 14 days. After that they lock again unless you buy Tikkavo Pro, which is a single payment. Nothing is charged automatically. The trial can be used once per Apple Account.</p>
-<h2>The tuner does not hear me</h2>
-<p>Allow the microphone in the iPhone's Settings, under Tikkavo.</p>
-<h2>Refunds</h2>
-<p>Apple handles payments and refunds: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<section class="hero wrap">
+<div class="hero-copy">
+<h1>One dial, three&nbsp;tools</h1>
+<p class="muted">A metronome, a tempo trainer and a tuner in one iPhone app.</p>
+<div class="pick" role="group" aria-label="Tools"><button type="button" data-tool="metronome" data-alt="Tikkavo metronome screen on iPhone at 120 BPM" aria-pressed="true" style="--tool:var(--left)"><b>Metronome</b><span>Keep steady time</span></button><button type="button" data-tool="trainer" data-alt="Tikkavo trainer screen on iPhone, climbing from 80 to 140 BPM" aria-pressed="false" style="--tool:var(--mid)"><b>Trainer</b><span>Get faster, step by step</span></button><button type="button" data-tool="tuner" data-alt="Tikkavo tuner screen on iPhone, showing the A string of a guitar in tune" aria-pressed="false" style="--tool:var(--right)"><b>Tuner</b><span>Tune your instrument</span></button></div>
+<p class="soon">Coming soon to the App Store.</p>
+</div>
+<div class="shot"><img id="hero-shot" data-shot="metronome" src="assets/shots/metronome-disco-en.jpg" width="720" height="1565" alt="Tikkavo metronome screen on iPhone at 120 BPM"></div>
 </section>
 
-<hr>
+<section class="themes wrap" id="themes">
+<h2>Seven looks</h2>
+<p class="muted">Pick one and this page and its screenshots change with it. In the app, the icon on your Home Screen changes too.</p>
+<div class="icons">
+<button type="button" data-set-theme="disco" aria-pressed="true"><img src="assets/icon-disco.png" width="192" height="192" alt="">Disco</button>
+<button type="button" data-set-theme="classic" aria-pressed="false"><img src="assets/icon-classic.png" width="192" height="192" alt="">Classic</button>
+<button type="button" data-set-theme="nocturne" aria-pressed="false"><img src="assets/icon-nocturne.png" width="192" height="192" alt="">Nocturne</button>
+<button type="button" data-set-theme="daylight" aria-pressed="false"><img src="assets/icon-daylight.png" width="192" height="192" alt="">Daylight</button>
+<button type="button" data-set-theme="blueprint" aria-pressed="false"><img src="assets/icon-blueprint.png" width="192" height="192" alt="">Blueprint</button>
+<button type="button" data-set-theme="patina" aria-pressed="false"><img src="assets/icon-patina.png" width="192" height="192" alt="">Patina</button>
+<button type="button" data-set-theme="phosphor" aria-pressed="false"><img src="assets/icon-phosphor.png" width="192" height="192" alt="">Phosphor</button>
+</div>
+</section>
 
-<section id="pl" lang="pl">
-<h1>Pomoc Tikkavo</h1>
-<p>Tikkavo to metronom, trener tempa i stroik na iPhone'a.</p>
-<h2>Kontakt</h2>
-<p>Napisz na <a href="mailto:support@tikkavo.com">support@tikkavo.com</a>. Podaj model iPhone'a i wersję iOS.</p>
-<h2>Mam Pro, a funkcje są zablokowane</h2>
-<p>Stuknij zablokowaną funkcję, a potem „Przywróć zakup”. Użyj tego samego konta Apple, na którym był zakup.</p>
-<h2>Jak działa darmowy okres próbny?</h2>
-<p>Uruchamiasz go samodzielnie, z zablokowanej funkcji albo z Ustawień. Na 14 dni otwiera trenera, stroik, dodatkowe brzmienia i motyw Disco. Potem znów się zablokują, chyba że kupisz Tikkavo Pro, czyli jednorazową płatność. Nic nie jest pobierane automatycznie. Z okresu próbnego można skorzystać raz na konto Apple.</p>
-<h2>Stroik mnie nie słyszy</h2>
-<p>Zezwól na mikrofon w Ustawieniach iPhone'a, w sekcji Tikkavo.</p>
-<h2>Zwroty</h2>
-<p>Płatności i zwroty obsługuje Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<section class="feature wrap">
+<div class="copy">
+<h2>Get faster without noticing</h2>
+<p class="muted">Set where you start and where you want to end up. The tempo climbs on its own while you keep playing.</p>
+<ul>
+<li>Drag the two flags on the ring to set the start and end tempo.</li>
+<li>Choose how big each step is and how many bars it lasts.</li>
+<li>Hold at the target, or loop back to the start.</li>
+</ul>
+</div>
+<div class="shot"><img data-shot="trainer" src="assets/shots/trainer-disco-en.jpg" width="720" height="1565" loading="lazy" alt="Tikkavo trainer screen on iPhone, climbing from 80 to 140 BPM"></div>
+</section>
+
+<section class="feature flip wrap">
+<div class="copy">
+<h2>Tune with the same dial</h2>
+<p class="muted">Play a note. Tikkavo names it and shows how far off you are.</p>
+<ul>
+<li>Guitar, bass, violin and ukulele, or chromatic for everything else.</li>
+<li>Tap a string to aim at it, or hear the note you are tuning to.</li>
+<li>The sound is processed on your iPhone and never recorded.</li>
+</ul>
+</div>
+<div class="shot"><img data-shot="tuner" src="assets/shots/tuner-disco-en.jpg" width="720" height="1565" loading="lazy" alt="Tikkavo tuner screen on iPhone, showing the A string of a guitar in tune"></div>
+</section>
+
+<section class="details wrap">
+<h2>Made for practice</h2>
+<div class="grid">
+<div><h3>Steady under load</h3><p class="muted">Clicks are placed on the audio clock ahead of time, so a busy phone does not shift the beat.</p></div>
+<div><h3>Tap tempo</h3><p class="muted">Tap along with the music and Tikkavo works out the tempo.</p></div>
+<div><h3>Beats you can edit</h3><p class="muted">Accent any beat, or mute it and count that one yourself.</p></div>
+<div><h3>Keeps going when locked</h3><p class="muted">Lock the phone or switch apps and the click carries on.</p></div>
+<div><h3>Feel it or see it</h3><p class="muted">Turn on a vibration or a screen flash for every beat.</p></div>
+<div><h3>No accounts, no ads</h3><p class="muted">The app does not collect your data.</p></div>
+</div>
+</section>
+
+<section class="plans wrap">
+<h2>The metronome is free</h2>
+<p class="muted">Try everything else free for 14 days. Tikkavo Pro is one payment, not a subscription, and nothing is charged automatically.</p>
+<div class="cols">
+<div class="plan"><h3>Free</h3><ul>
+<li>The full metronome, 30 to 300 BPM</li>
+<li>Tap tempo and accents</li>
+<li>Every meter and subdivision</li>
+<li>Six themes</li>
+</ul></div>
+<div class="plan pro"><h3>Tikkavo Pro</h3><ul>
+<li>Tempo trainer</li>
+<li>Tuner</li>
+<li>Three extra click voices</li>
+<li>The Disco theme</li>
+</ul></div>
+</div>
+</section>
+
+<section class="support wrap" id="support">
+<h2>Support</h2>
+<p>Write to <a href="mailto:support@tikkavo.com">support@tikkavo.com</a>. Please include your iPhone model and iOS version.</p>
+<div class="grid">
+<div><h3>I bought Pro and it is still locked</h3><p class="muted">Tap a locked feature, then Restore purchase. Use the same Apple Account you bought it with.</p></div>
+<div><h3>How does the free trial work?</h3><p class="muted">You start it yourself from a locked feature or from Settings. It opens the trainer, the tuner, the extra voices and the Disco theme for 14 days. After that they lock again unless you buy Tikkavo Pro. The trial can be used once per Apple Account.</p></div>
+<div><h3>The tuner does not hear me</h3><p class="muted">Allow the microphone in the iPhone's Settings, under Tikkavo.</p></div>
+<div><h3>Refunds</h3><p class="muted">Apple handles payments and refunds: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></div>
+</div>
 </section>
 </main>
+
+<footer><div class="wrap">
+<span>Tikkavo</span>
+<a href="privacy.html">Privacy policy</a>
+<a href="mailto:support@tikkavo.com">support@tikkavo.com</a>
+</div></footer>
 </body>
 </html>
